@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "fidelidade",
-      "database_id": "248efb9d-6434-4cc4-a8d6-a1b076ec6256",
+      "database_id": "c35ac81e-17aa-4413-a373-7202d3090951",
       "migrations_dir": "migrations"
     }
   ]
