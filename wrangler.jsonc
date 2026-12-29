@@ -1,0 +1,18 @@
+{
+  "name": "cartao-fidelidade-digital",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fidelidade",
+      "database_id": "248efb9d-6434-4cc4-a8d6-a1b076ec6256",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
